@@ -1,0 +1,24 @@
+# Environments
+.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Data and Models
+dataset/
+王祖琦实训/
+2025 数据科学与智能软件项目实训/
+out/
+*.bin
+*.pt
+*.pth
+*.joblib
+*.npy
+*.npz
+*.h5
+
+# OS generated files
+.DS_Store
+Thumbs.db
